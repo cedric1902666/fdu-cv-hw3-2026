@@ -1,0 +1,2 @@
+python launch.py --config configs/dreamfusion-sd.yaml --train --gpu 0 system.prompt_processor.pretrained_model_name_or_path=/root/final_task1/object_b/models/AI-ModelScope/stable-diffusion-2-1-base system.guidance.pretrained_model_name_or_path=/root/final_task1/object_b/models/AI-ModelScope/stable-diffusion-2-1-base system.prompt_processor.prompt=a ceramic teapot with floral pattern
+Namespace(config='configs/dreamfusion-sd.yaml', gpu='0', train=True, validate=False, test=False, export=False, gradio=False, verbose=False, typecheck=False)

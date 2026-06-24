@@ -1,0 +1,7 @@
+{
+  "episodes": 5124,
+  "action_l1_mean": 0.26574961929732466,
+  "action_l1_episode_mean": 0.2657776015590808,
+  "success_rate_proxy": 0.04156908665105386,
+  "l1_threshold": 0.15
+}

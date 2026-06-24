@@ -1,0 +1,11 @@
+# 题目二 ACT — 推荐在 Linux + GPU 服务器运行（Python 3.10）
+lerobot==0.3.3
+torch>=2.0
+torchvision>=0.15
+wandb
+matplotlib
+pandas
+pyarrow
+huggingface_hub
+tqdm
+termcolor

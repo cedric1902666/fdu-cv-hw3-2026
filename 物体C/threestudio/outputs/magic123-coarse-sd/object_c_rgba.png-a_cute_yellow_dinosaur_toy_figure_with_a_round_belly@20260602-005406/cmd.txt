@@ -1,0 +1,2 @@
+python launch.py --config configs/magic123-coarse-sd.yaml --train --gpu 0 data.image_path=../object_c/processed/object_c_rgba.png system.prompt_processor.prompt=a cute yellow dinosaur toy figure with a round belly
+Namespace(config='configs/magic123-coarse-sd.yaml', gpu='0', train=True, validate=False, test=False, export=False, gradio=False, verbose=False, typecheck=False)

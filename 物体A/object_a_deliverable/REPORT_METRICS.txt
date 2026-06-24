@@ -1,0 +1,39 @@
+物体 A — 实验记录
+==================
+
+物体名称: 奶龙（多视角实拍）
+生成方式: 真实多视角重建 + 2DGS
+
+--- 输入 ---
+照片数量: 159
+原始 COLMAP 相机模型: OPENCV（带畸变）
+训练用数据: 经 colmap image_undistorter 转为 PINHOLE
+
+--- 训练 ---
+环境: conda activate 2dgs_bg
+命令:
+  python train.py \
+    -s ~/final_task1/object_a/undistorted \
+    -m ~/final_task1/object_a/output \
+    --iterations 30000 \
+    --checkpoint_iterations 7000 15000 30000
+
+--- 评估 (iter 30000) ---
+L1:   0.013836762681603432
+PSNR: 33.57432441711426
+
+--- 渲染 ---
+python render.py -m .../output -s .../undistorted --skip_mesh --skip_test
+python render.py -m .../output -s .../undistorted --skip_mesh --skip_train --skip_test --render_path
+
+--- 报告可用素材 ---
+1. results/renders/ vs gt/ 对比图
+2. render_traj_color.mp4 漫游视频
+3. models/point_cloud_30000.ply 几何展示
+4. models/fuse_post.ply 网格
+
+--- 与 B/C 对比时可填 ---
+几何准确度: 高（真实多视角）
+纹理细节: 高（实拍）
+计算耗时: 约 10 分钟训练（L20 GPU）
+输入成本: 需环绕拍摄

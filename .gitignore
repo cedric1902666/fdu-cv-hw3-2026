@@ -1,0 +1,73 @@
+# Python / 虚拟环境
+**/.venv/
+**/__pycache__/
+*.pyc
+.pydeps/
+**/.cache/
+**/*.egg-info/
+**/build/
+
+# 数据集与缓存
+**/data/
+**/splitA/
+**/splitB/
+**/splitC/
+**/splitD/
+**/splitABC/
+D:/lerobot_cache/
+
+# 权重与大体积打包（提交 Google Drive，不进 Git）
+**/*.pth
+**/*.safetensors
+**/*.ply
+HW3_model_weights.zip
+_pack_staging/
+**/*.tar.gz
+**/*.zip
+
+# 题目二 checkpoint
+题目二_ACT/outputs/
+**/training_state/
+
+# 2DGS 官方源码克隆（请自行 clone 官方 repo）
+物体A/object_a_deliverable/code/
+
+# threestudio 运行快照中的完整源码 / ckpt（保留 cmd、metrics、export mesh）
+**/threestudio/outputs/**/code/
+**/threestudio/outputs/**/ckpts/
+**/threestudio/outputs/**/save/
+!**/threestudio/outputs/**/save/it*-export/
+
+# 2DGS 点云输出
+**/point_cloud/
+
+# Blender / COLMAP 大文件
+**/*.blend
+**/*.blend1
+**/colmap/database.db
+**/*.tiff
+
+# 训练日志
+**/*.log
+
+# 物体 A 全部实拍图（见 HW3_model_weights.zip）
+物体A/images/
+
+# 背景完整渲染输出
+背景/**/background/output/garden/test/
+背景/**/background/output/garden/train/
+背景/**/background/output/garden/point_cloud/
+
+# Word 临时文件
+~$*
+**/~$*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# LaTeX 编译产物（保留 .tex / .sty）
+report/*.aux
+report/*.log
+report/*.out
+report/*.pdf
